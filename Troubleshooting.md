@@ -62,8 +62,8 @@ Next, in the folder where `entralinked.jar` is located, look for a folder called
   }
 }
 ```
-Once you've done all that, save the file and restart both Entralinked and your game.\
-It should allow you to use Game Sync now!
+Once you've done all that, restart Entralinked and switch your primary DNS back to that.\
+When you restart your game afterwards, you should be able to use Game Sync!
 
 ## Oh.. you've reached the end
 If your problem wasn't listed, or none of the solutions worked, please create an [issue](https://github.com/kuroppoi/entralinked/issues).\
