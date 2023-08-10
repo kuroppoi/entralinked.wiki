@@ -34,36 +34,17 @@ Make sure that `entralinked.jar` is in a location where it can read and write fi
 Alternatively, you can elevate the process by running it through an elevated Command Prompt.
 
 ### 60000 followed by 52200
-If you do not care about losing your friend code, then you can simply erase the Nintendo WFC Configuration of your DS.\
+You can resolve this issue very easily by choosing "Update PID" under the "Help" tab and following the steps there.\
+Make sure to restart your game after doing this.\
+![image](https://github.com/kuroppoi/entralinked/assets/68156848/89f1f00c-2745-4141-9059-53b1827047b5)\
+If this does not resolve the issue, then you will have to erase the Nintendo WFC Configuration of your DS.\
 The way this is achieved depends on the system used.\
 On DS or DS Lite, you can do it from the main menu of the game.\
 Note that for 3DS you will have to do it like this as well, but using a generation 4 game instead.\
 ![image](https://github.com/kuroppoi/entralinked/assets/68156848/18052165-2b95-48cc-aa61-9e521bdccab9)
 ![image](https://github.com/kuroppoi/entralinked/assets/68156848/c61fbdf2-db41-403f-8caf-9af79c4f95c6)
 ![image](https://github.com/kuroppoi/entralinked/assets/68156848/4ab4984f-dcd9-4c2e-8731-d7e717ef5b14)\
-On DSi, you can do it through the System Settings.\
-If you do not want to lose your friend code or are otherwise unable to erase your WFC configuration, there is an alternative solution but it is a bit tricky.\
-Assuming you have used Poké Classic Network before, set your primary DNS back to that of Poké Classic and start your game.\
-Write down your Friend Code (which you can view using the Pal Pad) and enter the Wi-Fi club or GTS by talking to the lady upstairs at the Pokémon Center.\
-While connected to the Wi-Fi club or GTS, navigate to [this website](https://wiimmfi.de/stats/game/syachi2ds) and in the table, copy the value of `pid` in the row where `fc` matches your Friend Code.\
-Next, in the folder where `entralinked.jar` is located, look for a folder called `users` and open the file that matches your Nintendo Wi-Fi Connection ID with a text editor.
-```json
-{
-  "id" : "1234567890",
-  "password" : "123",
-  "profiles" : {
-    "IRAJ12abc34" : {
-      "id" : 123456789, <----- Replace this number with the pid you copied earlier (be careful not to remove the comma!)
-      "firstName" : "NDS:0000000000000000",
-      "lastName" : null,
-      "aimName" : "0f03e41c9",
-      "zipCode" : "IRAO"
-    }
-  }
-}
-```
-Once you've done all that, restart Entralinked and switch your primary DNS back to that.\
-When you restart your game afterwards, you should be able to use Game Sync!
+On DSi, you can do it through the System Settings.
 
 ## Oh.. you've reached the end
 If your problem wasn't listed, or none of the solutions worked, please create an [issue](https://github.com/kuroppoi/entralinked/issues).\
