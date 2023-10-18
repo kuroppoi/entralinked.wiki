@@ -36,15 +36,12 @@ Alternatively, you can elevate the process by running it through an elevated Com
 ### 60000 followed by 52200
 You can resolve this issue very easily by choosing "Update PID" under the "Help" tab and following the steps there.\
 Make sure to restart your game after doing this.\
+If you do not know where to find your Wi-Fi Connection ID, here's how:
+- **On DS/DS Lite:** Pokémon Save File Select Screen -> Nintendo WFC Settings -> Options -> System Information
+- **On DSi:** System Settings -> Internet -> Options -> System Information
+- **On 3DS:** System Settings -> Internet Settings -> Nintendo DS Connections -> Options -> System Information
+
 ![image](https://github.com/kuroppoi/entralinked/assets/68156848/89f1f00c-2745-4141-9059-53b1827047b5)\
-If this does not resolve the issue, then you will have to erase the Nintendo WFC Configuration of your DS.\
-The way this is achieved depends on the system used.\
-On DS or DS Lite, you can do it from the main menu of the game.\
-Note that for 3DS you will have to do it like this as well, but using a generation 4 game instead.\
-![image](https://github.com/kuroppoi/entralinked/assets/68156848/18052165-2b95-48cc-aa61-9e521bdccab9)
-![image](https://github.com/kuroppoi/entralinked/assets/68156848/c61fbdf2-db41-403f-8caf-9af79c4f95c6)
-![image](https://github.com/kuroppoi/entralinked/assets/68156848/4ab4984f-dcd9-4c2e-8731-d7e717ef5b14)\
-On DSi, you can do it through the System Settings.
 
 ## Oh.. you've reached the end
 If your problem wasn't listed, or none of the solutions worked, please create an [issue](https://github.com/kuroppoi/entralinked/issues).\
