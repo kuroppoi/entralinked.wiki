@@ -5,7 +5,7 @@ If nothing happens when attempting to run Entralinked, make sure that the file a
 1) Try using [jarfix](https://johann.loefflmann.net/en/software/jarfix/index.html) and see if that resolves the issue.
 2) Try running Entralinked by right clicking on `entralinked.jar`, then "Open with -> Choose another app -> More apps -> Look for another app on this PC" and then navigate to where you installed Java and select `javaw.exe`. Then check "Always use this app to open .jar files" and hit OK.
 3) If that doesn't work, try uninstalling and reinstalling Java completely.
-4) As a last resort, open up a Command Prompt in the folder where `entralinked.jar` is located, type in the command `java -jar entralinked.jar` and hit enter.\
+4) As a last resort, open up a Command Prompt in the folder where `entralinked.jar` is located, type in the command `java -jar entralinked.jar` and hit enter.
 This should start Entralinked.
 
 ## One or more servers failed to start
@@ -28,6 +28,11 @@ A pesky error code.
 4) Make sure that the firewall allows Java to communicate on public/private networks.
 5) Try to use a different network altogether, such as a mobile hotspot.
 
+### 13212 (Maintenance)
+You likely have other connections configured on your DS.\
+Delete them.\
+If this is not the case, set your secondary DNS to `0.0.0.0` by deleting the connection and recreating it.
+
 ### 20100
 The most common cause for this error is SSL not being initialized as a result of Entralinked not having read or write permissions.\
 Make sure that `entralinked.jar` is in a location where it can read and write files.\
@@ -41,7 +46,7 @@ If you do not know where to find your Wi-Fi Connection ID, here's how:
 - **On DSi:** System Settings -> Internet -> Options -> System Information
 - **On 3DS:** System Settings -> Internet Settings -> Nintendo DS Connections -> Options -> System Information
 
-![image](https://github.com/kuroppoi/entralinked/assets/68156848/89f1f00c-2745-4141-9059-53b1827047b5)\
+![image](https://github.com/kuroppoi/entralinked/assets/68156848/89f1f00c-2745-4141-9059-53b1827047b5)
 
 ## Oh.. you've reached the end
 If your problem wasn't listed, or none of the solutions worked, please create an [issue](https://github.com/kuroppoi/entralinked/issues).\
