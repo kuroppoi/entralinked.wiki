@@ -39,6 +39,7 @@ Make sure that `entralinked.jar` is in a location where it can read and write fi
 Alternatively, you can elevate the process by running it through an elevated Command Prompt.
 
 ### 60000 followed by 52200
+Congrats! If you get this error code, then everything else is working as intended! This is the final stretch, so hold on just a bit longer!\
 You can resolve this issue very easily by choosing "Update PID" under the "Help" tab and following the steps there.\
 Make sure to restart your game after doing this.\
 If you do not know where to find your Wi-Fi Connection ID, here's how:
