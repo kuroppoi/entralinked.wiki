@@ -28,9 +28,9 @@ First, go through this checklist to narrow down the cause:
 3) Make sure that a VPN or Virtual Machine isn't causing interference.
 4) Try to use a different network altogether, such as a mobile hotspot.
 
-If it's none of those things, then it's (unfortunately) most likely a firewall problem.\
+If it's none of those things, then it's most likely a firewall problem.\
 Make sure that the firewall isn't blocking Java or any of the ports `53`, `80`, `443` or `29900`.\
-On windows, use the search function to look for `Allow an app through Windows Firewall` and configure it to allow Java.\
+On Windows, use the search function to look for `Allow an app through Windows Firewall` and allow everything with Java in its name.\
 If that doesn't work, you may have to manually allow them by creating (or deleting blocking rules if there are any) inbound and outbound rules using the `Windows Defender Firewall with Advanced Security` panel.\
 If you're not afraid of anything then you could also temporarily disable the firewall while using the program. Just don't forget to turn it back on.
 
