@@ -30,7 +30,7 @@ First, go through this checklist to narrow down the cause:
 
 If it's none of those things, then it's most likely a firewall problem.\
 Make sure that the firewall isn't blocking Java or any of the ports `53`, `80`, `443` or `29900`.\
-On Windows, use the search function to look for `Allow an app through Windows Firewall` and allow everything with Java in its name.\
+On Windows, use the search function to look for `Allow an app through Windows Firewall` and allow everything containing Java.\
 If that doesn't work, you may have to manually allow them by creating (or deleting blocking rules if there are any) inbound and outbound rules using the `Windows Defender Firewall with Advanced Security` panel.\
 If you're not afraid of anything then you could also temporarily disable the firewall while using the program. Just don't forget to turn it back on.
 
@@ -44,7 +44,7 @@ The most common cause for this error is SSL not being initialized as a result of
 Make sure that `entralinked.jar` is in a location where it can read and write files.\
 Alternatively, you can elevate the process by running it through an elevated Command Prompt.
 
-### 60000 followed by 52200
+### 60000 (followed by 52200 or similar codes on subsequent attempts)
 Congrats! If you get this error code, then everything else is working as intended! This is the final stretch, so hold on just a bit longer!\
 You can resolve this issue very easily by choosing "Update PID" under the "Help" tab and following the steps there.\
 Make sure to restart your game after doing this.\
