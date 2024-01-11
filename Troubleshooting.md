@@ -20,7 +20,7 @@ If this happens on the DNS server, disable [Internet Connection Sharing](https:/
 ## Error when using Game Sync
 Take note of which error code you get and check below for potential solutions.
 
-### 052110-x
+### 52110, 5221X or any other annoying looking error code that looks similar and isn't listed anywhere else
 An extremely annoying error code. You're unfortunate to have gotten this!\
 First, go through this checklist to narrow down the cause:
 1) Make sure that the primary DNS is configured correctly.
@@ -29,10 +29,8 @@ First, go through this checklist to narrow down the cause:
 4) Try to use a different network altogether, such as a mobile hotspot.
 
 If it's none of those things, then it's most likely a firewall problem.\
-Make sure that the firewall isn't blocking Java or any of the ports `53`, `80`, `443` or `29900`.\
-On Windows, use the search function to look for `Allow an app through Windows Firewall` and allow everything containing Java.\
-If that doesn't work, you may have to manually allow them by creating (or deleting blocking rules if there are any) inbound and outbound rules using the `Windows Defender Firewall with Advanced Security` panel.\
-If you're not afraid of anything then you could also temporarily disable the firewall while using the program. Just don't forget to turn it back on.
+Make sure that the firewall (or an antivirus) isn't blocking Java or any of the ports `53`, `80`, `443` or `29900`.\
+On Windows, use the search function to look for `Allow an app through Windows Firewall` and allow everything that has Java or OpenJDK in its name.
 
 ### 13212 (Maintenance)
 You likely have other connections configured on your DS.\
