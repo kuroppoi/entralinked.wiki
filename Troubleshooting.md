@@ -20,19 +20,7 @@ If this happens on the DNS server, disable [Internet Connection Sharing](https:/
 ## Error when using Game Sync
 Take note of which error code you get and check below for potential solutions.
 
-### 52110, 5221X or any other annoying looking error code that looks similar and isn't listed anywhere else
-An extremely annoying error code. You're unfortunate to have gotten this!\
-First, go through this checklist to narrow down the cause:
-1) Make sure that the primary DNS is configured correctly.
-2) Make sure that your DS is connected to the same network as your device running Entralinked.
-3) Make sure that a VPN or Virtual Machine isn't causing interference.
-4) Try to use a different network altogether, such as a mobile hotspot.
-
-If it's none of those things, then it's most likely a firewall problem.\
-Make sure that the firewall (or an antivirus) isn't blocking Java or any of the ports `53`, `80`, `443` or `29900`.\
-On Windows, use the search function to look for `Allow an app through Windows Firewall` and allow everything that has Java or OpenJDK in its name.
-
-### 13212 (Maintenance)
+### 20110 or 13212 (Maintenance)
 You likely have other connections configured on your DS.\
 Delete them.\
 If this is not the case, set your secondary DNS to `0.0.0.0` by deleting the connection and recreating it.
@@ -52,6 +40,18 @@ If you do not know where to find your Wi-Fi Connection ID, here's how:
 - **On 3DS:** System Settings -> Internet Settings -> Nintendo DS Connections -> Options -> System Information
 
 ![image](https://github.com/kuroppoi/entralinked/assets/68156848/89f1f00c-2745-4141-9059-53b1827047b5)
+
+### 52110, 52210 or similar codes
+First, go through this checklist to narrow down the cause:
+1) Make sure that the primary DNS is configured correctly.
+2) Make sure that your DS is connected to the same network as your device running Entralinked.
+3) Make sure that a VPN or Virtual Machine isn't causing interference.
+4) Try to use a different network altogether, such as a mobile hotspot.
+
+If it's none of those things, then it's most likely a firewall problem.\
+Make sure that the firewall (or an antivirus) isn't blocking Java/OpenJDK or any of the ports `53`, `80`, `443` or `29900`.\
+On Windows, use the search function to look for `Allow an app through Windows Firewall` and allow everything that has Java or OpenJDK in its name.\
+If that doesn't work, check your advanced firewall settings to see if any rules are blocking communication.
 
 ## Oh.. you've reached the end
 If your problem wasn't listed, or none of the solutions worked, please create an [issue](https://github.com/kuroppoi/entralinked/issues).\
