@@ -52,7 +52,3 @@ If it's none of those things, then it's most likely a firewall problem.\
 Make sure that the firewall (or an antivirus) isn't blocking Java/OpenJDK or any of the ports `53`, `80`, `443` or `29900`.\
 On Windows, use the search function to look for `Allow an app through Windows Firewall` and allow everything that has Java or OpenJDK in its name.\
 If that doesn't work, check your advanced firewall settings to see if any rules are blocking communication.
-
-## Oh.. you've reached the end
-If your problem wasn't listed, or none of the solutions worked, please create an [issue](https://github.com/kuroppoi/entralinked/issues).\
-Just make sure no duplicate issues already exist.
