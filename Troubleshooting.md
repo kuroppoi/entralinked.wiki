@@ -10,8 +10,7 @@ This should start Entralinked.
 
 ## One or more servers failed to start
 Scroll through the server console log and determine what the error is. Look for keywords such as error, exception etc.\
-Take note of which server failed to start. This could be the HTTP server, DNS server or GameSpy server.\
-If you're not sure about what the error is, feel free to open an [issue](https://github.com/kuroppoi/entralinked/issues) with the Entralinked log attached.
+Take note of which server failed to start. This could be the HTTP server, DNS server or GameSpy server.
 
 ### Address already in use: bind
 Make sure that no other programs are using the ports `80`, `53`, `443` and `29900`.\
